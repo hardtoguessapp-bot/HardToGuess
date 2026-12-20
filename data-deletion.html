@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Account and data deletion information for Hard to Guess.">
+  <meta name="theme-color" content="#32145E">
+  <title>Account & Data Deletion | Hard to Guess</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><div class="container nav">
+  <a class="brand" href="index.html"><span class="mark">?</span> Hard to Guess</a>
+  <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="data-deletion.html" aria-current="page">Data deletion</a><a href="rules.html">Game rules</a></nav>
+</div></header>
+
+<main>
+<section class="page-hero"><div class="container"><div class="eyebrow">Privacy & account controls</div><h1>Account & Data Deletion</h1><p>Information about the planned account deletion process for Hard to Guess.</p></div></section>
+<div class="container prose">
+  <div class="placeholder"><strong>IMPORTANT — DELETION IS NOT YET CONFIRMED AS AVAILABLE.</strong> This page is a pre-launch information draft. The account system and deletion workflow are still pending implementation and verification. Do not submit sensitive account credentials through this page.</div>
+  <h2>What deletion is intended to cover</h2>
+  <p>The product plan requires the account deletion process to address:</p>
+  <ul>
+    <li>The Supabase Auth identity.</li>
+    <li>Profile information, such as the chosen username and optional profile details.</li>
+    <li>Registered device push-notification tokens, if that feature is implemented.</li>
+    <li>Personal information in operational logs where practical.</li>
+    <li>Historical winner records, subject to the limited anonymized-history exception below.</li>
+  </ul>
+  <h2>What may remain</h2>
+  <p>To preserve the integrity of public game history, a historical winner entry may remain in anonymized form after account deletion. If retained, it should not expose the deleted player's email, provider identifier, or other unnecessary personal information. The final retention details must be disclosed in the Privacy Policy.</p>
+  <h2>How to request deletion</h2>
+  <p>Once the account deletion feature is implemented, this page will provide the in-app steps and/or a verified request channel. Until then, there is no confirmed automated deletion form or working deletion endpoint.</p>
+  <p class="placeholder"><strong>Operator action before launch:</strong> Add a monitored account-deletion contact or a working deletion request mechanism here. Replace [ACCOUNT DELETION CONTACT] with an email address controlled by the operator, and document identity verification and completion timelines after those procedures are implemented.</p>
+  <h2>Before you publish this page</h2>
+  <ul>
+    <li>Implement deletion of the Supabase Auth identity and associated profile data.</li>
+    <li>Remove associated push tokens and handle personal data in logs where practical.</li>
+    <li>Define and test what happens to historical winner records.</li>
+    <li>Provide a confirmation and a realistic completion timeline.</li>
+    <li>Test the complete flow with a non-production account.</li>
+    <li>Update the Privacy Policy to match the real deletion behavior.</li>
+  </ul>
+  <p>For more information about planned data handling, read the <a href="privacy.html">Privacy Policy draft</a>.</p>
+</div></main>
+
+<footer><div class="container footer-inner">
+  <div><strong>Hard to Guess</strong><br><span class="small">Think Harder. Guess Smarter.</span></div>
+  <div class="footer-links">
+    <a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a>
+    <a href="data-deletion.html">Data deletion</a><a href="rules.html">Game rules</a>
+  </div>
+  <div class="small">© 2026 Hard to Guess. All rights reserved.</div>
+</div></footer>
+</body></html>

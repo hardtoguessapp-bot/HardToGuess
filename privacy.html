@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy draft for Hard to Guess.">
+  <meta name="theme-color" content="#32145E">
+  <title>Privacy Policy | Hard to Guess</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><div class="container nav">
+  <a class="brand" href="index.html"><span class="mark">?</span> Hard to Guess</a>
+  <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a><a href="data-deletion.html">Data deletion</a><a href="rules.html">Game rules</a></nav>
+</div></header>
+
+<main>
+<section class="page-hero"><div class="container"><div class="eyebrow">Legal information</div><h1>Privacy Policy</h1><p>How Hard to Guess intends to handle information when the app's account and game services are implemented.</p></div></section>
+<div class="container prose">
+  <div class="placeholder"><strong>PRE-LAUNCH DRAFT — NOT YET A FINAL OR ACTIVE PRIVACY NOTICE.</strong> This website is a preparation draft. The app is still in development; Supabase authentication and account management are not yet verified as implemented. Before publishing this as the live policy, the operator must confirm actual SDKs, backend settings, analytics, advertising, notifications, retention, and contact details.</div>
+  <p><strong>Last updated:</strong> [INSERT DATE BEFORE PUBLICATION]</p>
+  <h2>1. Who operates the app</h2>
+  <p>Hard to Guess (“we,” “us,” or “the app”) is planned as an Android daily guessing game. The operator's legal name and privacy contact details must be added before public release.</p>
+  <h2>2. Information the app is designed to use</h2>
+  <p>The current product plan describes the following information as potentially necessary if the corresponding features are implemented:</p>
+  <ul>
+    <li><strong>Account information:</strong> a Supabase user identifier and a chosen username.</li>
+    <li><strong>Optional profile information:</strong> a display name or avatar that a player provides or approves.</li>
+    <li><strong>Preferences:</strong> the player's choice to appear publicly as @username or as “Anonymous” when winning, and an optional winner-alert preference.</li>
+    <li><strong>Game records:</strong> guesses, puzzle participation, streak/statistics, and winner records needed to operate the game.</li>
+    <li><strong>Device notification token:</strong> an Android push token only if push notifications are implemented and enabled.</li>
+    <li><strong>Technical and security records:</strong> limited operational or abuse-prevention logs, subject to the final implementation and retention rules.</li>
+  </ul>
+  <p>This list describes planned product requirements, not a claim that all of these data are currently collected. The final policy must be updated to match the actual release.</p>
+  <h2>3. Sign-in providers</h2>
+  <p>Google Sign-In and Facebook Login through Supabase are planned. Provider access tokens and secrets must not be stored in public application tables or exposed to other players. The final policy must explain the exact information received from each provider and link to the providers' privacy notices once integration is live.</p>
+  <h2>4. How information may be used</h2>
+  <ul>
+    <li>Create and maintain player accounts and profiles.</li>
+    <li>Operate daily puzzles, validate guesses, prevent duplicate winners, and maintain game statistics.</li>
+    <li>Display winner information according to the player's selected Public or Anonymous setting.</li>
+    <li>Send optional game notifications if the player enables them and the feature is implemented.</li>
+    <li>Protect the service, investigate abuse, troubleshoot errors, and maintain security.</li>
+  </ul>
+  <h2>5. Public and anonymous winner display</h2>
+  <p>The planned game lets a winner choose Public (showing @username) or Anonymous. An anonymous winner should be shown only as “Anonymous” on public surfaces and integrations. The app should not publicly show a winner's email address, provider ID, OAuth token, or private profile fields.</p>
+  <h2>6. Service providers and sharing</h2>
+  <p>The product plan anticipates Supabase for authentication and backend services, Google and Facebook for sign-in, and Firebase Cloud Messaging if notifications are enabled. These integrations are planned, not confirmed as active. The final policy must identify the providers actually used, their roles, and any other recipients before launch. We do not claim that no third parties receive data.</p>
+  <h2>7. Retention</h2>
+  <p>Information should be retained only as long as needed for the disclosed purposes, security, legal obligations, and game integrity. The product plan anticipates that a historical winner record may remain after account deletion in anonymized form to preserve game history. The exact retention periods and deletion schedule have not yet been finalized and must be added before release.</p>
+  <h2>8. Account deletion</h2>
+  <p>A clear account deletion process is a launch requirement. The planned deletion scope includes the Supabase Auth identity, profile data, device push tokens, personal information in logs where practical, and historical winner records. Some historical winner entries may remain only as anonymized records for game integrity. The deletion workflow is not confirmed as operational yet. See <a href="data-deletion.html">Account & Data Deletion</a>.</p>
+  <h2>9. Children's privacy</h2>
+  <p>The intended minimum age and the process for handling information relating to children have not been specified in the current product plan. This section must be completed by the operator before public release; do not publish this draft as a final policy until that decision is made.</p>
+  <h2>10. Security</h2>
+  <p>The development plan calls for access controls, database row-level security, server-side validation of game actions, protection of privileged credentials, and avoiding unnecessary personal information in logs. No online service can guarantee absolute security.</p>
+  <h2>11. Changes to this policy</h2>
+  <p>We may update this policy as the app changes. The final published policy should show its effective date and explain how material changes will be communicated.</p>
+  <h2>12. Contact</h2>
+  <p class="placeholder"><strong>Replace before publication:</strong> [PRIVACY CONTACT EMAIL] — use an email address controlled by the app operator. Do not leave this placeholder in the live policy.</p>
+</div></main>
+
+<footer><div class="container footer-inner">
+  <div><strong>Hard to Guess</strong><br><span class="small">Think Harder. Guess Smarter.</span></div>
+  <div class="footer-links">
+    <a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a>
+    <a href="data-deletion.html">Data deletion</a><a href="rules.html">Game rules</a>
+  </div>
+  <div class="small">© 2026 Hard to Guess. All rights reserved.</div>
+</div></footer>
+</body></html>
